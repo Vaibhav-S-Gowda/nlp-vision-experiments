@@ -1,53 +1,54 @@
-# Natural Language Processing & Computer Vision Experiments
+# Natural Language Processing and Computer Vision Experiments
+
+Practice notebooks and scripts covering text processing, word embeddings, classical computer vision, transformer-based vision models, and NumPy fundamentals.
 
 
-A curated collection of practical implementations, algorithmic experiments, and foundational notebooks covering **Natural Language Processing (NLP)** and **Computer Vision (CV)**. This repository serves as a modular codebase for text preprocessing, web scraping, pattern extraction, feature engineering, word embeddings (Word2Vec, FastText, GloVe), and vision processing algorithms.
-
----
-
-## Usage & Setup
+## Getting Started
 
 ### Prerequisites
-- Python 3.8 or higher installed on your system.
 
-### Environment Setup
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Vaibhav-S-Gowda/nlp-vision-experiments.git
-   cd nlp-vision-experiments
-   ```
+- Python 3.9 or higher
+- An internet connection for web scraping and for downloading pretrained models
 
-2. (Optional) Create and activate a virtual environment:
-   ```bash
-   python -m venv .venv
-   # Windows
-   .venv\Scripts\activate
-   # Linux/macOS
-   source .venv/bin/activate
-   ```
+### Installation
 
-3. Install required packages:
-   ```bash
-   pip install requests beautifulsoup4 pandas nltk spacy scikit-learn gensim
-   python -m spacy download en_core_web_sm
-   ```
+```bash
+git clone https://github.com/Vaibhav-S-Gowda/nlp-vision-experiments.git
+cd nlp-vision-experiments
 
-### Running Scripts & Notebooks
-- Run standalone Python scripts:
-  ```bash
-  python "Unit-01/NLP and Preprocessing techniques/01-Python-basics-for-text/14-mini-nlp-program.py"
-  ```
-- Launch Jupyter Notebooks:
-  ```bash
-  jupyter notebook
-  ```
+python -m venv .venv
+.venv\Scripts\activate          # Windows
+source .venv/bin/activate       # Linux / macOS
 
----
+pip install jupyter numpy pandas openpyxl matplotlib requests beautifulsoup4 \
+    nltk spacy scikit-learn gensim torch torchvision transformers timm \
+    opencv-python pillow
+
+python -m spacy download en_core_web_sm
+python -m nltk.downloader punkt punkt_tab brown
+```
+
+On Windows Command Prompt or PowerShell, enter the `pip install` command on a single line without the backslash.
+
+### Usage
+
+```bash
+jupyter notebook
+```
+
+To run a standalone script:
+
+```bash
+python "Unit-01/NLP and Preprocessing techniques/01-Python-basics-for-text/14-mini-nlp-program.py"
+```
+
+## Note on File Paths
+
+Several notebooks load images, videos, or data files from local Windows paths. Update these paths to point to your own files before running them. Sample data for Unit 01 is available in [Unit-01/Experiential Learning/data](Unit-01/Experiential%20Learning/data); the images and video used in Units 03 and 04 are not included.
 
 ## Tech Stack
 
-- **Languages:** Python 3.x
-- **NLP & ML Libraries:** `spaCy`, `NLTK`, `scikit-learn`, `Gensim`
-- **Data & Web Utilities:** `pandas`, `NumPy`, `BeautifulSoup4`, `requests`
-- **Domain:** Natural Language Processing (NLP), Vector Semantics, Computer Vision (CV)
-
+- **Language:** Python
+- **NLP:** spaCy, NLTK, Gensim, scikit-learn, Hugging Face Transformers
+- **Computer vision:** OpenCV, Pillow, PyTorch, torchvision, timm
+- **Data and utilities:** NumPy, pandas, Matplotlib, Requests, Beautiful Soup
