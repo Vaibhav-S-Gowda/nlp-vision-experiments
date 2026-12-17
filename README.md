@@ -1,7 +1,5 @@
 # Natural Language Processing & Computer Vision Experiments
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Active_Development-orange.svg)]()
 
 A curated collection of practical implementations, algorithmic experiments, and foundational notebooks covering **Natural Language Processing (NLP)** and **Computer Vision (CV)**. This repository serves as a modular codebase for text preprocessing, web scraping, pattern extraction, feature engineering, word embeddings (Word2Vec, FastText, GloVe), and vision processing algorithms.
 
